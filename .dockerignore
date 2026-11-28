@@ -1,0 +1,29 @@
+# Secrets and local environments: never part of the build context
+.env
+.env.*
+.venv/
+venv/
+
+# Git and Docker files: not needed inside the image
+.git/
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yaml
+
+# Python caches and test or coverage output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Documentation: not needed to run the app
+docs/
