@@ -9,7 +9,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 WORKDIR /app
 
 RUN groupadd --system app \
- && useradd --system --gid app --home-dir /app --no-create-home app
+ && useradd --system --gid app --home-dir /app --no-create-home app \
+ && chown app:app /app
 
 # Dependencies first: this layer is rebuilt only when requirements.txt changes.
 COPY requirements.txt .
